@@ -1,5 +1,9 @@
 # RAC Solutions — Sitio oficial (portafolio y soluciones)
 
+**URL en producción:** <https://rac-solutions.vercel.app>
+**Repositorio del sitio:** <https://github.com/Reidel-GodOfWar/rac-solutions>
+**Registro de interesados (privado):** <https://github.com/Reidel-GodOfWar/rac-registros>
+
 Landing ultramoderna de la MIPYME **RAC Solutions** (Reidel Alcántara Castellanos),
 con estética de plataforma financiera: gráfico de velas en vivo, ticker, panel de
 producción, pipeline de desarrollo, centro de descargas y registro de lanzamientos.

@@ -1,0 +1,9 @@
+{
+  "name": "rac-solutions-sitio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio estático del portafolio de RAC Solutions (MIPYME de desarrollo de software) — Reidel Alcántara Castellanos",
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4"
+  }
+}

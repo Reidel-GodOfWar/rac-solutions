@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="oscuro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>RAC Solutions — Portafolio y Soluciones de Software | Reidel Alcántara Castellanos</title>
+  <meta name="description" content="Portafolio oficial de RAC Solutions, MIPYME de desarrollo de software liderada por Reidel Alcántara Castellanos: apps web en producción, proyectos móviles y de escritorio en desarrollo, descargas y registro para lanzamientos.">
+  <meta name="author" content="Reidel Alcántara Castellanos">
+  <meta name="keywords" content="portafolio, desarrollo de software, MIPYME, apps web, flutter, escritorio, Cuba, RAC Solutions">
+  <meta name="theme-color" content="#0a0d14">
+  <link rel="canonical" href="https://rac-solutions.vercel.app/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RAC Solutions">
+  <meta property="og:title" content="RAC Solutions — Mira primero. Luego, despega.">
+  <meta property="og:description" content="MIPYME de desarrollo de software: apps web en producción, proyectos móviles y de escritorio, descargas y registro para lanzamientos.">
+  <meta property="og:url" content="https://rac-solutions.vercel.app/">
+  <meta property="og:image" content="https://rac-solutions.vercel.app/assets/og-image.png">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RAC Solutions — Mira primero. Luego, despega.">
+  <meta name="twitter:description" content="Portafolio y soluciones de software: web, móvil y escritorio.">
+  <meta name="twitter:image" content="https://rac-solutions.vercel.app/assets/og-image.png">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "RAC Solutions",
+    "slogan": "Mira primero. Luego, despega.",
+    "description": "MIPYME de desarrollo de software: productos web, móviles y de escritorio.",
+    "founder": { "@type": "Person", "name": "Reidel Alcántara Castellanos", "jobTitle": "Fundador y Desarrollador Principal" },
+    "url": "https://rac-solutions.vercel.app/",
+    "logo": "https://rac-solutions.vercel.app/assets/icons/icon-512.png",
+    "sameAs": ["https://github.com/Reidel-GodOfWar"]
+  }
+  </script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <div id="cursor-punto" aria-hidden="true"></div>
+  <div id="cursor-aro" aria-hidden="true"></div>
+  <div id="progreso-scroll" aria-hidden="true"></div>
+
+  <!-- ============ BARRA DE NAVEGACIÓN ============ -->
+  <header id="navbar">
+    <nav class="contenedor barra" aria-label="Navegación principal">
+      <a href="#inicio" class="marca" aria-label="RAC Solutions — Inicio">
+        <svg class="marca-logo" viewBox="0 0 512 512" aria-hidden="true">
+          <defs><linearGradient id="lg-nav" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#2962FF"/><stop offset="1" stop-color="#00E0FF"/>
+          </linearGradient></defs>
+          <rect width="512" height="512" rx="112" fill="#131722"/>
+          <g stroke="url(#lg-nav)" stroke-width="12" stroke-linecap="round">
+            <line x1="174" y1="283" x2="174" y2="420"/><line x1="246" y1="232" x2="246" y2="420"/>
+            <line x1="317" y1="191" x2="317" y2="420"/><line x1="389" y1="130" x2="389" y2="420"/>
+          </g>
+          <g fill="url(#lg-nav)">
+            <rect x="152" y="307" width="44" height="93" rx="9"/><rect x="224" y="256" width="44" height="144" rx="9"/>
+            <rect x="295" y="215" width="44" height="185" rx="9"/><rect x="367" y="154" width="44" height="246" rx="9"/>
+          </g>
+        </svg>
+        <span class="marca-texto">RAC<em>Solutions</em></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#produccion">Producción</a></li>
+        <li><a href="#desarrollo">Desarrollo</a></li>
+        <li><a href="#descargas">Descargas</a></li>
+        <li><a href="#nosotros">Estudio</a></li>
+        <li><a href="#registro">Registro</a></li>
+      </ul>
+
+      <div class="nav-acciones">
+        <button id="btn-tema" type="button" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">
+          <svg class="icono-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="1.5" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22.5"/><line x1="1.5" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22.5" y2="12"/><line x1="4.6" y1="4.6" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.4" y2="19.4"/><line x1="4.6" y1="19.4" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.4" y2="4.6"/></g></svg>
+          <svg class="icono-luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="btn btn-fantasma btn-compacto" href="#contacto">Contáctanos</a>
+        <button id="btn-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ HERO ============ -->
+    <section id="inicio" class="hero">
+      <div class="hero-fondo" aria-hidden="true">
+        <div class="rejilla"></div>
+        <div class="aurora aurora-1"></div>
+        <div class="aurora aurora-2"></div>
+        <div class="ruido"></div>
+      </div>
+
+      <div class="contenedor hero-grid">
+        <div class="hero-texto">
+          <span class="chip" data-reveal>
+            <span class="chip-punto"></span>
+            MIPYME · Desarrollo de software y productos digitales
+          </span>
+          <h1 data-reveal style="--d:80ms">Mira primero.<br><span class="gradiente">Luego, despega.</span></h1>
+          <p class="hero-sub" data-reveal style="--d:160ms">
+            RAC Solutions es la MIPYME de desarrollo de software de <strong>Reidel Alcántara Castellanos</strong>:
+            diseñamos, construimos y operamos productos <strong>web</strong>, <strong>móviles</strong> y de
+            <strong>escritorio</strong> con la precisión de un trader y la constancia de un ingeniero.
+          </p>
+          <div class="hero-ctas" data-reveal style="--d:240ms">
+            <a class="btn btn-primario" href="#produccion">
+              Explorar portafolio
+              <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="4" x2="12" y2="20"/><polyline points="6 14 12 20 18 14"/></g></svg>
+            </a>
+            <a class="btn btn-fantasma" href="#descargas">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="4" x2="12" y2="18"/><polyline points="7 13 12 18 17 13"/><line x1="4" y1="21" x2="20" y2="21"/></g></svg>
+              Ir a descargas
+            </a>
+          </div>
+          <ul class="hero-stats" data-reveal style="--d:320ms">
+            <li><b data-contador="12" data-sufijo="">0</b><span>proyectos<br>en producción</span></li>
+            <li><b data-contador="3" data-sufijo="">0</b><span>productos<br>en desarrollo</span></li>
+            <li><b data-contador="3" data-sufijo="">0</b><span>plataformas<br>web · móvil · PC</span></li>
+            <li><b data-contador="99.9" data-sufijo="%" data-decimales="1">0</b><span>disponibilidad<br>de servicios</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-panel" data-reveal style="--d:200ms">
+          <div class="terminal" id="terminal">
+            <div class="terminal-barra">
+              <span class="punto punto-rojo"></span><span class="punto punto-amarillo"></span><span class="punto punto-verde"></span>
+              <span class="terminal-titulo">RACSOL · Portafolio · <em class="envivo">EN VIVO</em></span>
+            </div>
+            <div class="terminal-cotizacion">
+              <div class="cot-izq">
+                <span class="cot-simbolo">RACSOL</span>
+                <span class="cot-precio" id="cot-precio">—</span>
+              </div>
+              <span class="cot-cambio" id="cot-cambio">—</span>
+            </div>
+            <canvas id="grafico" role="img" aria-label="Gráfico animado de velas japonesas que representa el crecimiento del portafolio"></canvas>
+            <div class="terminal-pie">
+              <span>A <b id="ohlc-o">—</b></span>
+              <span>Máx <b id="ohlc-h">—</b></span>
+              <span>Mín <b id="ohlc-l">—</b></span>
+              <span>C <b id="ohlc-c">—</b></span>
+              <span class="envivo-celda"><i class="envivo-dot"></i> transmisión en vivo</span>
+            </div>
+          </div>
+          <div class="flotante flotante-1" aria-hidden="true">
+            <b>99.9%</b><span>uptime</span>
+          </div>
+          <div class="flotante flotante-2" aria-hidden="true">
+            <b>+3</b><span>en desarrollo</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cinta de cotizaciones -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-pista" id="ticker-pista"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS EN PRODUCCIÓN ============ -->
+    <section id="produccion" class="seccion">
+      <div class="contenedor">
+        <div class="seccion-cabecera" data-reveal>
+          <span class="kicker">Portafolio en producción</span>
+          <h2>Productos funcionando hoy, <span class="gradiente">en el mundo real</span></h2>
+          <p class="seccion-lead">
+            Cada aplicación de esta lista está desplegada y disponible para sus usuarios.
+            Pulsa cualquier tarjeta para abrir la versión en vivo; los enlaces y descripciones
+            se mantienen actualizados desde el panel de datos del sitio.
+          </p>
+        </div>
+        <div class="tarjetas-grid" id="grid-produccion"></div>
+        <div class="centrado" data-reveal>
+          <button class="btn btn-fantasma" id="btn-mas-proyectos" type="button">
+            Mostrar todo el portafolio
+            <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></g></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EN DESARROLLO ============ -->
+    <section id="desarrollo" class="seccion seccion-alt">
+      <div class="contenedor">
+        <div class="seccion-cabecera" data-reveal>
+          <span class="kicker">Laboratorio de desarrollo</span>
+          <h2>Lo que estamos <span class="gradiente">construyendo ahora</span></h2>
+          <p class="seccion-lead">
+            Una mirada transparente al pipeline del estudio: etapas, avance real y repositorios
+            públicos de los productos que verán la luz próximamente.
+          </p>
+        </div>
+        <ol class="roadmap" id="roadmap"></ol>
+      </div>
+    </section>
+
+    <!-- ============ DESCARGAS ============ -->
+    <section id="descargas" class="seccion">
+      <div class="contenedor">
+        <div class="seccion-cabecera" data-reveal>
+          <span class="kicker">Centro de descargas</span>
+          <h2>Lleva nuestros productos <span class="gradiente">contigo</span></h2>
+          <p class="seccion-lead">
+            Aplicaciones web abiertas en línea y paquetes instalables para móvil y escritorio.
+            Filtra por plataforma y descarga con un solo toque.
+          </p>
+        </div>
+        <div class="filtros" data-reveal role="tablist" aria-label="Filtrar descargas por plataforma">
+          <button class="filtro activo" data-filtro="todos" type="button" aria-pressed="true">Todos</button>
+          <button class="filtro" data-filtro="web" type="button" aria-pressed="false">Web</button>
+          <button class="filtro" data-filtro="android" type="button" aria-pressed="false">Android</button>
+          <button class="filtro" data-filtro="escritorio" type="button" aria-pressed="false">Escritorio</button>
+        </div>
+        <div class="tarjetas-grid" id="grid-descargas"></div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE EL ESTUDIO ============ -->
+    <section id="nosotros" class="seccion seccion-alt">
+      <div class="contenedor">
+        <div class="seccion-cabecera" data-reveal>
+          <span class="kicker">Sobre RAC Solutions</span>
+          <h2>Ingeniería con <span class="gradiente">sello personal</span></h2>
+        </div>
+        <div class="nosotros-grid">
+          <div class="perfil" data-reveal>
+            <div class="perfil-avatar" aria-hidden="true">RA</div>
+            <h3>Reidel Alcántara Castellanos</h3>
+            <p class="perfil-rol">Fundador · Lead Developer · Arquitecto de soluciones</p>
+            <ul class="perfil-chips">
+              <li>Full Stack</li><li>Flutter</li><li>Tauri</li><li>MCP</li><li>PostgreSQL</li><li>Next.js</li>
+            </ul>
+            <div class="perfil-datos">
+              <span>MIPYME cubana de desarrollo de software</span>
+              <span>Base: Cuba · Proyectos para el mundo</span>
+            </div>
+          </div>
+          <div class="nosotros-texto" data-reveal style="--d:120ms">
+            <p>
+              RAC Solutions nace con una idea simple: el software de una pequeña empresa puede
+              tener la misma calidad, el mismo monitoreo y la misma ambición que el de un gran
+              estudio. Cada producto se construye como una cartera de inversión: se investiga,
+              se mide, se lanza y se opera.
+            </p>
+            <div class="valores">
+              <div class="valor">
+                <span class="valor-icono">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><line x1="12" y1="7" x2="12" y2="12"/><line x1="12" y1="12" x2="15.5" y2="14"/></g></svg>
+                </span>
+                <b>Precisión</b>
+                <span>Datos, métricas y versiones como hábito diario.</span>
+              </div>
+              <div class="valor">
+                <span class="valor-icono">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 9 12 4 17"/><line x1="13" y1="17" x2="20" y2="17"/></g></svg>
+                </span>
+                <b>Transparencia</b>
+                <span>Pipelines abiertos: el avance se muestra, no se promete.</span>
+              </div>
+              <div class="valor">
+                <span class="valor-icono">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><polyline points="9 12 11.5 14.5 16 9.5"/></g></svg>
+                </span>
+                <b>Fiabilidad</b>
+                <span>Servicios monitorizados con disponibilidad de mercado.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REGISTRO ============ -->
+    <section id="registro" class="seccion seccion-registro">
+      <div class="contenedor">
+        <div class="registro-tarjeta" data-reveal>
+          <div class="registro-copy">
+            <span class="kicker kicker-claro">Registro y lanzamientos</span>
+            <h2>Sé el primero en probar <span class="gradiente">cada lanzamiento</span></h2>
+            <p>
+              Únete a la lista del estudio: acceso anticipado a versiones beta, APK de primeras
+              versiones móviles y novedades del pipeline antes que nadie.
+            </p>
+            <ul class="registro-beneficios">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="4 12.5 9 17.5 20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Acceso anticipado a betas y demos</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="4 12.5 9 17.5 20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>APK de las primeras versiones móviles</li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="4 12.5 9 17.5 20 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Boletín con avances reales del desarrollo</li>
+            </ul>
+            <p class="registro-nota">Tus datos se usan solo para avisarte de lanzamientos. Sin spam, y con baja en un clic.</p>
+          </div>
+
+          <form class="registro-form" id="form-registro" method="post" action="/api/registro" novalidate>
+            <label for="campo-nombre">Nombre
+              <input id="campo-nombre" name="nombre" type="text" maxlength="80" autocomplete="name" placeholder="Tu nombre" required>
+            </label>
+            <label for="campo-email">Correo electrónico
+              <input id="campo-email" name="email" type="email" maxlength="120" autocomplete="email" placeholder="tu@correo.com" required>
+            </label>
+            <label for="campo-interes">Me interesa
+              <select id="campo-interes" name="interes" required>
+                <option value="novedades" selected>Lanzamientos y novedades</option>
+                <option value="web">Apps web en producción</option>
+                <option value="movil">Apps móviles (Android / iOS)</option>
+                <option value="escritorio">Suite de escritorio (Windows)</option>
+                <option value="colaborar">Colaborar en un proyecto</option>
+              </select>
+            </label>
+            <label for="campo-mensaje">Mensaje <em class="opcional">(opcional)</em>
+              <textarea id="campo-mensaje" name="mensaje" rows="3" maxlength="500" placeholder="Cuéntanos qué producto te interesa…"></textarea>
+            </label>
+            <button class="btn btn-primario btn-ancho" id="btn-registro" type="submit">
+              <span class="btn-texto">Registrarme</span>
+              <span class="btn-carga" aria-hidden="true"></span>
+            </button>
+            <p class="form-estado" id="registro-estado" role="status" aria-live="polite"></p>
+            <p class="form-respaldo" id="registro-respaldo" hidden>
+              En este momento el registro en línea no está disponible; puedes escribirnos directamente a
+              <a id="enlace-respaldo" href="mailto:reidelalcantarac@gmail.com">reidelalcantarac@gmail.com</a>.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto" class="seccion seccion-contacto">
+      <div class="contenedor centrado">
+        <div class="seccion-cabecera" data-reveal>
+          <span class="kicker">Hablemos</span>
+          <h2>¿Un proyecto en mente? <span class="gradiente">Hagamos la análisis técnica.</span></h2>
+          <p class="seccion-lead">
+            Diseño de producto, desarrollo a medida, integraciones o mantenimiento evolutivo:
+            escríbenos y definimos alcance, plan y entregables.
+          </p>
+        </div>
+        <div class="contacto-acciones" data-reveal style="--d:120ms">
+          <a class="contacto-correo" href="mailto:reidelalcantarac@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></g></svg>
+            reidelalcantarac@gmail.com
+          </a>
+          <div class="contacto-botones">
+            <a class="btn btn-fantasma" href="https://github.com/Reidel-GodOfWar" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 6 3 12 8 18"/><polyline points="16 6 21 12 16 18"/><line x1="13.5" y1="4" x2="10.5" y2="20"/></g></svg>
+              GitHub
+            </a>
+            <a class="btn btn-fantasma" href="mailto:reidelalcantarac@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></g></svg>
+              Correo
+            </a>
+          </div>
+          <p class="contacto-nota">Respuesta habitual en 24–48 horas laborables.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="pie">
+    <div class="contenedor pie-grid">
+      <div class="pie-marca">
+        <a href="#inicio" class="marca marca-pie">
+          <span class="marca-texto">RAC<em>Solutions</em></span>
+        </a>
+        <p>MIPYME de desarrollo de software. Portafolio de productos web, móviles y de escritorio, con pipeline abierto y descargas públicas.</p>
+        <p class="pie-estado"><i class="envivo-dot"></i> Todos los sistemas en operación</p>
+      </div>
+      <nav class="pie-col" aria-label="Productos destacados">
+        <b>Productos</b>
+        <a href="#produccion">PalomaGest</a>
+        <a href="#produccion">ConstrucHub</a>
+        <a href="#produccion">CalcMat Cuba</a>
+        <a href="#produccion">Ficha de Costo</a>
+        <a href="#descargas">Descargas</a>
+      </nav>
+      <nav class="pie-col" aria-label="Mapa del sitio">
+        <b>Estudio</b>
+        <a href="#produccion">Producción</a>
+        <a href="#desarrollo">Desarrollo</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#registro">Registro</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <nav class="pie-col" aria-label="Conectar">
+        <b>Conecta</b>
+        <a href="https://github.com/Reidel-GodOfWar" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:reidelalcantarac@gmail.com">Correo</a>
+      </nav>
+    </div>
+    <div class="contenedor pie-legal">
+      <span>© <span id="anio">2026</span> RAC Solutions · MIPYME de desarrollo de software · Hecho en Cuba</span>
+      <span class="mono">v1.0 · desplegado en Vercel</span>
+    </div>
+  </footer>
+
+  <div id="toasts" aria-live="polite"></div>
+  <button id="volver-arriba" type="button" aria-label="Volver arriba" title="Volver arriba">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="6 11 12 5 18 11"/></g></svg>
+  </button>
+  <canvas id="confeti" aria-hidden="true"></canvas>
+
+  <noscript>
+    <p style="text-align:center;padding:16px;color:#e6eaf2;background:#131722">
+      Este sitio necesita JavaScript para mostrar el portafolio completo. Contacto: reidelalcantarac@gmail.com · GitHub: Reidel-GodOfWar
+    </p>
+  </noscript>
+  <script src="/js/data.js" defer></script>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

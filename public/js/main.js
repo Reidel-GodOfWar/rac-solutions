@@ -361,7 +361,7 @@
     var mapa = [
       ["proyectos-produccion", stats.produccion],
       ["proyectos-desarrollo", stats.desarrollo],
-      ["plataformas", stats.plataformas],
+      ["releases-publicados", stats.descargas],
       ["disponibilidad", stats.disponibilidad]
     ];
     var bs = $$(".hero-stats b[data-contador]");
